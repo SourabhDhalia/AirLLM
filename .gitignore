@@ -1,0 +1,49 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+airllm.egg-info
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints
+
+# ---- Virtual environments ----
+.venv/
+venv/
+env/
+ENV/
+
+# ---- Caches (pip / Hugging Face) ----
+.hf_cache/
+.pip_cache/
+.cache/
+
+# ---- Downloaded models & AirLLM split shards (huge, never commit) ----
+*.safetensors
+*.gguf
+*.bin
+*.mlx
+*.mlx.npz
+*.npz
+splitted_model/
+splitted_model.*/
+Llama-*/
+Qwen*/
+Mistral*/
+models/
+model_*/
+
+# ---- Logs / scratch ----
+*.log
+
+# ---- OS / editor ----
+.DS_Store
+.idea/
+.idea
+.vscode/
+*.swp
